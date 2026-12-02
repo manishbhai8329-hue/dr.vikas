@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101611">
+  <title>Vikas Ladha | Market Education</title>
+
+  <!-- Meta Pixel Code -->
+  <script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '4494485300863530');
+  fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=4494485300863530&ev=PageView&noscript=1"
+  alt=""></noscript>
+  <!-- End Meta Pixel Code -->
+
+  <style>
+    *{box-sizing:border-box}
+    body{
+      margin:0;min-height:100svh;padding:18px;display:grid;place-items:center;
+      background:radial-gradient(circle at top,#25452e,#101611 62%);
+      color:#f5f7f4;font-family:Arial,Helvetica,sans-serif
+    }
+    .card{
+      width:min(100%,410px);padding:28px 22px;text-align:center;
+      border:1px solid #385441;border-radius:24px;
+      background:#111b14eF;box-shadow:0 20px 60px #0008
+    }
+    .tag{color:#a9d5ad;font-size:11px;font-weight:bold;letter-spacing:2px}
+    h1{margin:12px 0 8px;font-size:34px}
+    .copy{color:#d1d9d2;font-size:15px;line-height:1.55}
+    .topics{margin:18px 0;padding:12px;border:1px solid #304638;
+      border-radius:12px;color:#c8d5ca;font-size:13px}
+    .cta{
+      display:block;padding:15px;border-radius:12px;background:#a9e6ad;
+      color:#102014;text-decoration:none;font-size:14px;font-weight:bold
+    }
+    .timer,.disclaimer{color:#aebbb0;font-size:11px;line-height:1.5}
+    .timer{margin:12px 0 0}.disclaimer{margin:16px 0 0}
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="tag">MARKET LEARNING</div>
+    <h1>Vikas Ladha</h1>
+    <p class="copy">
+      Explore stock market concepts, chart basics and financial awareness
+      through educational content.
+    </p>
+    <div class="topics">Learn the basics · Understand market terms · Build awareness</div>
+
+    <a class="cta" href="https://t.me/+HjECw3TW5I45YWM1"
+       target="_blank" rel="noopener noreferrer"
+       onclick="if(typeof fbq==='function')fbq('track','Subscribe')">
+      JOIN THE TELEGRAM CHANNEL
+    </a>
+
+    <p class="timer">Opening in <span id="seconds">5</span> seconds</p>
+    <p class="disclaimer">
+      For educational purposes only. Not investment advice or a buy/sell recommendation.
+      Investments in securities are subject to market risks.
+    </p>
+  </main>
+
+  <script>
+    const link = 'https://t.me/+HjECw3TW5I45YWM1';
+    let seconds = 5;
+    const display = document.getElementById('seconds');
+
+    const redirectTimer = setInterval(() => {
+      display.textContent = --seconds;
+      if (seconds <= 0) {
+        clearInterval(redirectTimer);
+        window.location.href = link;
+      }
+    }, 1000);
+  </script>
+</body>
+</html>
