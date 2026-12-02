@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101611">
-  <title>Vikas Ladha | Market Education</title>
+  <title>Dr. Vikas Ladha | Market Education</title>
 
   <!-- Meta Pixel Code -->
   <script>
@@ -19,9 +19,11 @@
   fbq('init', '4494485300863530');
   fbq('track', 'PageView');
   </script>
-  <noscript><img height="1" width="1" style="display:none"
-  src="https://www.facebook.com/tr?id=4494485300863530&ev=PageView&noscript=1"
-  alt=""></noscript>
+  <noscript>
+    <img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=4494485300863530&ev=PageView&noscript=1"
+      alt="">
+  </noscript>
   <!-- End Meta Pixel Code -->
 
   <style>
@@ -32,27 +34,46 @@
       color:#f5f7f4;font-family:Arial,Helvetica,sans-serif
     }
     .card{
-      width:min(100%,410px);padding:28px 22px;text-align:center;
+      width:min(100%,410px);padding:25px 22px;text-align:center;
       border:1px solid #385441;border-radius:24px;
-      background:#111b14eF;box-shadow:0 20px 60px #0008
+      background:#111b14ef;box-shadow:0 20px 60px #0008
     }
+    .photo{
+      width:92px;height:92px;margin:0 auto 15px;border-radius:50%;
+      border:2px solid #a9e6ad;background:#203a28;
+      box-shadow:0 0 22px #a9e6ad40;overflow:hidden;
+      display:grid;place-items:center
+    }
+    .photo img{width:100%;height:100%;object-fit:cover}
+    .fallback{color:#a9e6ad;font-size:25px;font-weight:bold}
     .tag{color:#a9d5ad;font-size:11px;font-weight:bold;letter-spacing:2px}
-    h1{margin:12px 0 8px;font-size:34px}
+    h1{margin:10px 0 8px;font-size:32px}
     .copy{color:#d1d9d2;font-size:15px;line-height:1.55}
-    .topics{margin:18px 0;padding:12px;border:1px solid #304638;
-      border-radius:12px;color:#c8d5ca;font-size:13px}
+    .topics{
+      margin:18px 0;padding:12px;border:1px solid #304638;
+      border-radius:12px;color:#c8d5ca;font-size:13px
+    }
     .cta{
       display:block;padding:15px;border-radius:12px;background:#a9e6ad;
       color:#102014;text-decoration:none;font-size:14px;font-weight:bold
     }
     .timer,.disclaimer{color:#aebbb0;font-size:11px;line-height:1.5}
-    .timer{margin:12px 0 0}.disclaimer{margin:16px 0 0}
+    .timer{margin:12px 0 0}
+    .disclaimer{margin:16px 0 0}
   </style>
 </head>
+
 <body>
   <main class="card">
+    <div class="photo">
+      <span class="fallback" id="fallback">VL</span>
+      <img src="https://github.com/manishbhai8329-hue/vikasimage/releases/download/tt/vikas.jpg" alt="Dr. Vikas Ladha"
+           onload="document.getElementById('fallback').style.display='none'"
+           onerror="this.style.display='none'">
+    </div>
+
     <div class="tag">MARKET LEARNING</div>
-    <h1>Vikas Ladha</h1>
+    <h1>Dr. Vikas Ladha</h1>
     <p class="copy">
       Explore stock market concepts, chart basics and financial awareness
       through educational content.
@@ -67,8 +88,8 @@
 
     <p class="timer">Opening in <span id="seconds">5</span> seconds</p>
     <p class="disclaimer">
-      For educational purposes only. Not investment advice or a buy/sell recommendation.
-      Investments in securities are subject to market risks.
+      For educational purposes only. Not investment advice or a buy/sell
+      recommendation. Investments in securities are subject to market risks.
     </p>
   </main>
 
